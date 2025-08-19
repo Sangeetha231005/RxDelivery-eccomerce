@@ -1,0 +1,106 @@
+@import url('https://fonts.googleapis.com/css2?family=Pacifico&family=Roboto:wght@400;700&display=swap');
+
+html, body, #root {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+}
+/* Container for background image */
+.landing-container {
+  background-image: url('./assets/bg_hd.jpg'); /* Ensure this is HD (1920x1080) */
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  height: 100vh;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  overflow: hidden;
+}
+
+/* Transparent gradient overlay */
+.gradient-overlay {
+  background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.4));
+  padding: 50px 20px;
+  border-radius: 15px;
+  text-align: center;
+  color: white;
+  animation: fadeIn 2s ease;
+  max-width: 600px;
+  width: 90%;
+}
+
+/* Title styling with animation */
+.animated-title {
+  font-size: 2rem;
+  font-weight: bold;
+  margin-bottom: 20px;
+  font-family: 'Roboto', sans-serif;
+  animation: slideIn 1s ease;
+}
+
+/* Welcome RxDelivery with stylish font and fade-in-up animation */
+.animated-subtitle {
+  font-size: 2.2rem;
+  margin-bottom: 30px;
+  font-family: 'Pacifico', cursive;
+  animation: fadeInUp 2s ease forwards;
+}
+
+/* Continue button styling */
+.continue-btn {
+  padding: 12px 40px;
+  font-size: 1.2rem;
+  background: linear-gradient(45deg, #4CAF50, #81C784);
+  color: white;
+  border: none;
+  border-radius: 30px;
+  cursor: pointer;
+  transition: transform 0.3s ease, background 0.3s ease;
+  font-family: 'Roboto', sans-serif;
+}
+
+.continue-btn:hover {
+  background: linear-gradient(45deg, #43A047, #66BB6A);
+  transform: scale(1.05);
+}
+
+/* Fade-in overlay animation */
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+/* Slide-in title animation */
+@keyframes slideIn {
+  from { opacity: 0; transform: translateY(-30px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* Fade-in-up subtitle animation */
+@keyframes fadeInUp {
+  0% {
+    opacity: 0;
+    transform: translateY(40px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Responsive adjustments */
+@media (max-width: 600px) {
+  .animated-title {
+    font-size: 1.5rem;
+  }
+  .animated-subtitle {
+    font-size: 1.8rem;
+  }
+  .continue-btn {
+    padding: 10px 30px;
+    font-size: 1rem;
+  }
+}
